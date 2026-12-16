@@ -101,10 +101,10 @@
     "package": "cp ../LICENSE LICENSE && vsce package --out devcontainer-builder.vsix"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "@types/vscode": "~1.140.0",
-    "@vscode/vsce": "^4.0.0",
-    "tsx": "^4.19.0",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "~1.150.0",
+    "@vscode/vsce": "^4.1.1",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "keywords": [
